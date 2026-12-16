@@ -1,6 +1,7 @@
 # DeepSeek-PoW-Solver (deepseekhashv1)
 
 standalone solver for deepseek's proof-of-work puzzle. c implementation + python port.
+client version (x-client-version): `2.10.2` (16.12.2026)
 
 ## what it does
 server gives you: a 32-byte `challenge`, a `prefix` (salt_expiry_), and `difficulty` (usually 144000). find `n` in `[0, difficulty)` such that:
